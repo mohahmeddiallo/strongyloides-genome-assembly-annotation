@@ -60,9 +60,3 @@ Check every input path, sample glob, resource request, and output location befor
 submitting a job. In particular, confirm which assembly filename is passed to
 QUAST and that the reference genome and annotation are available.
 
-## Repository notes
-
-This repository contains workflow code and documentation only. Do not commit
-sequencing reads, genome assemblies, annotation evidence, databases, credentials,
-or large run outputs. Add a data manifest or download/accession instructions when
-these can be shared publicly.
