@@ -1,0 +1,9 @@
+BlobTools workflow notes
+
+The scripts expect assembly FASTA, metadata YAML, BLAST hits, and mapped-read
+coverage files in the relative locations shown in the commands. These input
+files are not included. Set BLAST_DB to your local BLAST database prefix when
+running runBlast.sh, and TAXDUMP_DIR to the directory containing the taxonomy
+dump when running createBlob.sh. Adjust sample names and relative paths for the
+dataset being analyzed.
+

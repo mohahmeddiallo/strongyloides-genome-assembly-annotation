@@ -1,0 +1,10 @@
+The reordering was performed using MAUVE aligner
+
+Steps
+
+1. Select Tools > Move contigs
+2. Select output location
+3. Drag the draft assembly into the window 'Sequences to align'
+3. Then drag the reference assembly to reorder against
+4. In any case, make sure the reference is listed before the draft assembly.
+5. Start
